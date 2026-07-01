@@ -1,0 +1,243 @@
+
+> fitboy-client@1.0.0 start
+> vite
+
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m287[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5175[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m11:28:47 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:28:48 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:28:49 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:29:00 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m11:29:01 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m11:29:02 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m11:32:14 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:32:14 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Home.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitmax/client/src/App.jsx[39m:2:17
+[33m  17 |  var _s = $RefreshSig$();
+  18 |  import React, { useState } from "react";
+  19 |  import Home from "./pages/Home.jsx";
+     |                    ^
+  20 |  import Calculator from "./pages/Calculator.jsx";
+  21 |  import Plans from "./pages/Plans.jsx";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m11:32:21 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/Home.jsx[22m
+[2m11:32:22 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m11:32:24 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m11:32:51 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m11:32:52 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m11:32:53 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m11:32:58 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m11:33:00 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m11:42:25 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m11:42:25 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:42:25 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Plans.jsx[22m
+[2m11:42:25 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/About.jsx[22m
+[2m11:42:25 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Analytics.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/src/App.jsx[39m:5:22
+[33m  20 |  import Calculator from "./pages/Calculator.jsx";
+  21 |  import Plans from "./pages/Plans.jsx";
+  22 |  import Analytics from "./pages/Analytics.jsx";
+     |                         ^
+  23 |  import Chat from "./pages/Chat.jsx";
+  24 |  import About from "./pages/About.jsx";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m11:42:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m11:42:27 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m11:42:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Plans.jsx[22m
+[2m11:42:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/About.jsx[22m
+[2m11:42:28 pm[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "./pages/Analytics.jsx" from "src/App.jsx". Does the file exist?
+[2m11:42:28 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Analytics.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/src/App.jsx[39m:5:22
+[33m  20 |  import Calculator from "./pages/Calculator.jsx";
+  21 |  import Plans from "./pages/Plans.jsx";
+  22 |  import Analytics from "./pages/Analytics.jsx";
+     |                         ^
+  23 |  import Chat from "./pages/Chat.jsx";
+  24 |  import About from "./pages/About.jsx";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m11:42:36 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/Analytics.jsx[22m
+[2m11:42:36 pm[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "./pages/Chat.jsx" from "src/App.jsx". Does the file exist?
+[2m11:42:36 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Chat.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/src/App.jsx[39m:6:17
+[33m  21 |  import Plans from "./pages/Plans.jsx";
+  22 |  import Analytics from "./pages/Analytics.jsx";
+  23 |  import Chat from "./pages/Chat.jsx";
+     |                    ^
+  24 |  import About from "./pages/About.jsx";
+  25 |  import "./styles.css";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m11:42:37 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/Analytics.jsx[22m
+[2m11:42:37 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/Analytics.jsx[22m
+[2m11:42:38 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Chat.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/src/App.jsx[39m:6:17
+[33m  21 |  import Plans from "./pages/Plans.jsx";
+  22 |  import Analytics from "./pages/Analytics.jsx";
+  23 |  import Chat from "./pages/Chat.jsx";
+     |                    ^
+  24 |  import About from "./pages/About.jsx";
+  25 |  import "./styles.css";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m11:42:42 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/Chat.jsx[22m
+[2m11:42:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Analytics.jsx[22m
+[2m11:42:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Chat.jsx[22m
+[2m11:43:12 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m11:43:14 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:00:08 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m12:00:08 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/About.jsx[22m
+[2m12:00:51 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m12:00:51 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/About.jsx[22m
+[2m12:01:24 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:01:24 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:01:24 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m12:01:24 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Nutrition.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/src/App.jsx[39m:4:22
+[33m  19 |  import Home from "./pages/Home.jsx";
+  20 |  import Calculator from "./pages/Calculator.jsx";
+  21 |  import Nutrition from "./pages/Nutrition.jsx";
+     |                         ^
+  22 |  import Workouts from "./pages/Workouts.jsx";
+  23 |  import Analytics from "./pages/Analytics.jsx";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 6)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m12:01:24 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:01:32 am[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m12:01:32 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m12:01:32 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:01:32 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:01:33 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "./pages/Workouts.jsx" from "src/App.jsx". Does the file exist?
+[2m12:01:33 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./pages/Workouts.jsx" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/src/App.jsx[39m:5:21
+[33m  20 |  import Calculator from "./pages/Calculator.jsx";
+  21 |  import Nutrition from "./pages/Nutrition.jsx";
+  22 |  import Workouts from "./pages/Workouts.jsx";
+     |                        ^
+  23 |  import Analytics from "./pages/Analytics.jsx";
+  24 |  import Chat from "./pages/Chat.jsx";[39m
+      at TransformPluginContext._formatError (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 7)
+      at async TransformPluginContext.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/RISHI%20JHA/OneDrive/Desktop/fitboy/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m12:01:36 am[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/Workouts.jsx[22m
+[2m12:01:37 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:01:37 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:01:39 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:01:41 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:01:42 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:10:23 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:10:23 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:10:25 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:10:25 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:10:27 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:10:27 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:10:28 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:10:28 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:10:33 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:10:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:10:36 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:10:37 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:19:58 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:19:58 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:20:01 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:20:01 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:20:10 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:20:12 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:21:51 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:21:51 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:21:51 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:21:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:21:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:21:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:22:54 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:22:56 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:23:06 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:23:07 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:23:30 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:23:33 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:24:31 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:24:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:24:42 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:24:56 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:27:32 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:27:34 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:27:38 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:27:40 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:30:50 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:30:52 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m12:30:59 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:31:02 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:31:04 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:31:11 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx[22m
+[2m12:34:50 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:34:54 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m

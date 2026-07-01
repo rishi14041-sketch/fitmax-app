@@ -1,0 +1,58 @@
+
+> fitmax-client@1.0.0 start
+> vite
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m286[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+Error: [31m  Failed to scan for dependencies from entries:
+  C:/Users/RISHI JHA/OneDrive/Desktop/fitboy/client/index.html
+
+  [39m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mThe JSX syntax extension is not currently enabled[0m
+
+    src/App.js:6:4:
+[37m      6 │     [32m<[37mdiv className="bg-black text-white min-h-screen p-4">
+        ╵     [32m^[0m
+
+  The esbuild loader for this file is currently set to "js" but it must be set to "jsx" to be able to parse JSX syntax. You can use "loader: { '.js': 'jsx' }" to do that.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mThe JSX syntax extension is not currently enabled[0m
+
+    src/index.js:6:12:
+[37m      6 │ root.render([32m<[37mApp />);
+        ╵             [32m^[0m
+
+  The esbuild loader for this file is currently set to "js" but it must be set to "jsx" to be able to parse JSX syntax. You can use "loader: { '.js': 'jsx' }" to do that.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mThe JSX syntax extension is not currently enabled[0m
+
+    src/pages/Dashboard.js:27:4:
+[37m      27 │     [32m<[37mdiv className="mt-4 space-y-3 max-w-md">
+         ╵     [32m^[0m
+
+  The esbuild loader for this file is currently set to "js" but it must be set to "jsx" to be able to parse JSX syntax. You can use "loader: { '.js': 'jsx' }" to do that.
+
+
+    at failureErrorWithLog (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:1472:15)
+    at C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:945:25
+    at runOnEndCallbacks (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:1315:45)
+    at buildResponseToResult (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:943:7)
+    at C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:955:9
+    at new Promise (<anonymous>)
+    at requestCallbacks.on-end (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:954:54)
+    at handleRequest (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:647:17)
+    at handleIncomingPacket (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:672:7)
+    at Socket.readFromStdout (C:\Users\RISHI JHA\OneDrive\Desktop\fitboy\client\node_modules\esbuild\lib\main.js:600:7)
+[2m11:16:05 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:16:06 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:16:50 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:22:21 pm[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m11:22:21 pm[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:22:23 pm[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m11:22:23 pm[22m [36m[1m[vite][22m[39m server restarted.
